@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005517-A9C3-ProgressionFreeGuaranteeRatioTendsToOneAtEveryLength",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "abbc908192db4cdf68fa519672b96018a202587b87a4ec90566d7a35b37dfe4e",
+      "source": {
+        "revision": "1e90c799f7c3861d5889f790396f1745cc2297bd",
+        "path": "README.md",
+        "sha256": "b95d82e47557250b12ae6f850a0005955d2b96dc304db20f7b3665cb7172dc26",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section IV(ii), printed page 307 (PDF page 14), display introduced by “or if for every k”. Section I, printed page 296, defines the denominator as the forcing threshold.",
+        "prior_credit": "James Riddell introduced the worst-case extremal function. Komlós, Sulyok and Szemerédi proved the constant-factor comparison."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $N$ be a positive integer and $k\\ge 3$ an integer. A nontrivial $k$-term arithmetic progression has the form $a,a+d,\\ldots,a+(k-1)d$ with integers $a$ and $d>0$. Let $R_k(N)$ be the maximum size of a subset of $\\{1,\\ldots,N\\}$ containing no such progression. Let $G_k(N)$ be the largest integer $m$ such that every set of $N$ distinct integers contains a subset of size at least $m$ with no such progression.\n\nErdős uses the least cardinality forcing a progression in the interval, which equals $R_k(N)+1$. Is the following limit equal to one for every fixed integer $k\\ge 3$?\n\n$$\\lim_{N\\to\\infty}\\frac{G_k(N)}{R_k(N)+1}=1$$",
+          "title": "Does the progression-free guarantee approach the interval maximum at every fixed length?",
+          "value": "This asks for asymptotic sharpness of the interval comparison at every fixed progression length."
+        },
+        "zh": {
+          "statement": "设 $N$ 为正整数，$k\\ge 3$ 为整数。非平凡的 $k$ 项等差数列形如 $a,a+d,\\ldots,a+(k-1)d$，其中 $a$ 和 $d$ 为整数且 $d>0$。令 $R_k(N)$ 为 $\\{1,\\ldots,N\\}$ 中不含这类数列的子集的最大基数。令 $G_k(N)$ 为能够对所有 $N$ 元整数集保证的最大基数 $m$，即每个这样的集合都含有一个基数至少为 $m$ 且不含这类数列的子集。\n\nErdős 使用区间内强制出现等差数列的最小基数，即 $R_k(N)+1$。对每个固定的整数 $k\\ge 3$，下列极限是否等于一？\n\n$$\\lim_{N\\to\\infty}\\frac{G_k(N)}{R_k(N)+1}=1$$",
+          "title": "对每个固定长度，无等差数列子集的普遍保证基数是否渐近等于区间最大基数？",
+          "value": "这个问题要求对每个固定的等差数列长度，判断初始整数区间给出的比较是否渐近精确。"
+        }
+      }
+    }
+  }
 }
